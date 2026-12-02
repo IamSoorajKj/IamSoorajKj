@@ -73,51 +73,15 @@ class Developer:
 
 <div align="center">
 
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/IamSoorajKj/learning_management_platform">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IamSoorajKj&repo=learning_management_platform&theme=tokyonight&hide_border=true" alt="learning_management_platform" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/IamSoorajKj/exam_pilot">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IamSoorajKj&repo=exam_pilot&theme=tokyonight&hide_border=true" alt="exam_pilot" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/IamSoorajKj/careconnect">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IamSoorajKj&repo=careconnect&theme=tokyonight&hide_border=true" alt="careconnect" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/IamSoorajKj/turfhub">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IamSoorajKj&repo=turfhub&theme=tokyonight&hide_border=true" alt="turfhub" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/IamSoorajKj/calorie_tracker">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IamSoorajKj&repo=calorie_tracker&theme=tokyonight&hide_border=true" alt="calorie_tracker" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/IamSoorajKj/expense_tracker">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IamSoorajKj&repo=expense_tracker&theme=tokyonight&hide_border=true" alt="expense_tracker" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/IamSoorajKj/product_management">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=IamSoorajKj&repo=product_management&theme=tokyonight&hide_border=true" alt="product_management" />
-      </a>
-    </td>
-  </tr>
-</table>
+| Project | Main Language | Last Updated |
+|:--|:--:|:--:|
+| [**learning_management_platform**](https://github.com/IamSoorajKj/learning_management_platform) | ![language](https://img.shields.io/github/languages/top/IamSoorajKj/learning_management_platform?style=flat-square&color=7c3aed) | ![last commit](https://img.shields.io/github/last-commit/IamSoorajKj/learning_management_platform?style=flat-square&color=0ea5e9) |
+| [**exam_pilot**](https://github.com/IamSoorajKj/exam_pilot) | ![language](https://img.shields.io/github/languages/top/IamSoorajKj/exam_pilot?style=flat-square&color=7c3aed) | ![last commit](https://img.shields.io/github/last-commit/IamSoorajKj/exam_pilot?style=flat-square&color=0ea5e9) |
+| [**careconnect**](https://github.com/IamSoorajKj/careconnect) | ![language](https://img.shields.io/github/languages/top/IamSoorajKj/careconnect?style=flat-square&color=7c3aed) | ![last commit](https://img.shields.io/github/last-commit/IamSoorajKj/careconnect?style=flat-square&color=0ea5e9) |
+| [**turfhub**](https://github.com/IamSoorajKj/turfhub) | ![language](https://img.shields.io/github/languages/top/IamSoorajKj/turfhub?style=flat-square&color=7c3aed) | ![last commit](https://img.shields.io/github/last-commit/IamSoorajKj/turfhub?style=flat-square&color=0ea5e9) |
+| [**calorie_tracker**](https://github.com/IamSoorajKj/calorie_tracker) | ![language](https://img.shields.io/github/languages/top/IamSoorajKj/calorie_tracker?style=flat-square&color=7c3aed) | ![last commit](https://img.shields.io/github/last-commit/IamSoorajKj/calorie_tracker?style=flat-square&color=0ea5e9) |
+| [**expense_tracker**](https://github.com/IamSoorajKj/expense_tracker) | ![language](https://img.shields.io/github/languages/top/IamSoorajKj/expense_tracker?style=flat-square&color=7c3aed) | ![last commit](https://img.shields.io/github/last-commit/IamSoorajKj/expense_tracker?style=flat-square&color=0ea5e9) |
+| [**product_management**](https://github.com/IamSoorajKj/product_management) | ![language](https://img.shields.io/github/languages/top/IamSoorajKj/product_management?style=flat-square&color=7c3aed) | ![last commit](https://img.shields.io/github/last-commit/IamSoorajKj/product_management?style=flat-square&color=0ea5e9) |
 
 </div>
 
@@ -128,23 +92,7 @@ class Developer:
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=IamSoorajKj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IamSoorajKj&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com?user=IamSoorajKj&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-</div>
-
-<br/>
-
-<!-- ===================== ACTIVITY GRAPH ===================== -->
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IamSoorajKj&bg_color=0d1117&color=58a6ff&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" width="100%" />
 
 </div>
 
